@@ -23,7 +23,7 @@ def open_file() -> None:
             print(f"Error opening file '{sys.argv[1]}': {error}")
 
 
-def main():
+def main() -> None:
     open_file()
 
 
